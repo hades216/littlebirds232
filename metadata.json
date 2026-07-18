@@ -1,0 +1,6 @@
+{
+  "name": "Little Birdss PK",
+  "description": "An online store for kids ethnic wear and designer party wear. Exquisite, premium handcrafted traditional ethnic kurtas, lehengas, sherwanis, and luxury designer party dresses for children.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
